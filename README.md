@@ -1,3 +1,4 @@
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/2a92c94eea5c4708873f6bfeef067542)](https://app.codacy.com/gh/youngkbba/prak1/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 # Shoe Store WebApp
 
 Веб-приложение для управления товарами обувного магазина.
